@@ -1,0 +1,15 @@
+# Base SQLite (données locales)
+data/*.db
+data/*.db-journal
+# Conserver le dossier data
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

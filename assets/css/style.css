@@ -1,0 +1,409 @@
+/* Keyce - Gestion des cours - Styles */
+
+:root {
+  --keyce-blue: #0d47a1;
+  --keyce-blue-light: #1565c0;
+  --keyce-dark: #0a2d5c;
+  --bg: #f5f7fa;
+  --card-bg: #fff;
+  --text: #1a1a2e;
+  --text-muted: #5c5c7a;
+  --border: #e0e4e8;
+  --success: #2e7d32;
+  --error: #c62828;
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(135deg, var(--keyce-dark) 0%, var(--keyce-blue) 100%);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-header .logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.site-header .tagline {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.95rem;
+}
+
+.nav-main {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.nav-main a {
+  color: rgba(255,255,255,0.95);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.nav-main a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.nav-main .user {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.9rem;
+}
+
+.btn-logout {
+  background: rgba(255,255,255,0.2);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius);
+}
+
+/* Main */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  width: 100%;
+  flex: 1;
+}
+
+.main-content h1 {
+  margin-top: 0;
+  color: var(--keyce-dark);
+  font-size: 1.75rem;
+}
+
+.main-content h2 {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* Login page */
+.page-login {
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.login-box {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 380px;
+}
+
+.login-box h1 {
+  margin: 0 0 0.25rem;
+  color: var(--keyce-blue);
+  text-align: center;
+}
+
+.login-box .tagline {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.form-login label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.form-login label span {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+  color: var(--text-muted);
+}
+
+.form-login input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+}
+
+.form-login button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background: var(--keyce-blue);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-login button:hover {
+  background: var(--keyce-blue-light);
+}
+
+.login-hint {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.btn-link {
+  color: var(--keyce-blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+/* Messages */
+.error {
+  color: var(--error);
+  background: #ffebee;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.success {
+  color: var(--success);
+  background: #e8f5e9;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+/* Dashboard cards */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--text);
+  text-align: center;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card-number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--keyce-blue);
+}
+
+.card-label {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Sections */
+.section-recent {
+  margin-top: 2rem;
+}
+
+.form-section, .table-section {
+  background: var(--card-bg);
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5rem;
+}
+
+/* Forms */
+.form-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: flex-end;
+}
+
+.form-inline label,
+.form-edit label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.form-inline label span,
+.form-edit label span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.form-inline input,
+.form-inline select,
+.form-inline textarea,
+.form-edit input,
+.form-edit select,
+.form-edit textarea {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  min-width: 120px;
+}
+
+.form-edit label {
+  margin-bottom: 1rem;
+}
+
+.form-edit input,
+.form-edit select,
+.form-edit textarea {
+  max-width: 400px;
+  width: 100%;
+}
+
+.form-edit textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form-inline button,
+.form-edit button {
+  padding: 0.5rem 1rem;
+  background: var(--keyce-blue);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.form-inline button:hover,
+.form-edit button:hover {
+  background: var(--keyce-blue-light);
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.btn-cancel {
+  padding: 0.5rem 1rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+}
+
+.btn-cancel:hover {
+  background: var(--bg);
+}
+
+/* Tables */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  background: var(--bg);
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.table tbody tr:hover {
+  background: rgba(0,0,0,0.02);
+}
+
+.table a {
+  color: var(--keyce-blue);
+  text-decoration: none;
+  margin-right: 0.75rem;
+}
+
+.table a:hover {
+  text-decoration: underline;
+}
+
+.link-delete {
+  color: var(--error) !important;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--keyce-dark);
+  color: rgba(255,255,255,0.85);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+.site-footer a {
+  color: #8ab4f8;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.site-footer p {
+  margin: 0.25rem 0;
+}
